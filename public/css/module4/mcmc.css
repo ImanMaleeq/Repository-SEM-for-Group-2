@@ -1,0 +1,233 @@
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.container h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+/* Progress card styling */
+.progress-card {
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f9fafb;
+    border-left: 5px solid #691075;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.progress-card h3 {
+    margin-top: 0;
+    color: #70257a;
+    font-weight: bold;
+}
+
+/* Paragraph styling */
+.progress-card p,
+.container > p {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Strong labels */
+.progress-card p strong,
+.container > p strong {
+    color: #444;
+    display: inline-block;
+    width: 200px;
+}
+
+/* Links styling */
+.progress-card a {
+    color: #5c98d8;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.progress-card a:hover {
+    color: #5c9ce1;
+}
+
+/* Status badges and notifications */
+.progress-card p:has(strong:contains("⚠")) {
+    background-color: #fff3cd;
+    padding: 10px;
+    border-radius: 5px;
+    border-left: 4px solid #ffc107;
+}
+
+.progress-card p:has(strong:contains("✅")) {
+    background-color: #d4edda;
+    padding: 10px;
+    border-radius: 5px;
+    border-left: 4px solid #28a745;
+}
+
+.progress-card p:has(strong:contains("🗂")) {
+    background-color: #d1ecf1;
+    padding: 10px;
+    border-radius: 5px;
+    border-left: 4px solid #17a2b8;
+}
+
+/* Done button styling */
+.done-button {
+    text-align: left;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+.done-button a {
+    width: 80px;
+    height: 40px;
+    line-height: 40px;
+    display: inline-block;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+    background-color: #993594;
+    color: white;
+}
+
+.done-button a:hover {
+    background-color: #64126b;
+}
+
+/* Empty state message */
+.container > p:last-of-type {
+    text-align: center;
+    font-style: italic;
+    color: #666;
+    margin-top: 20px;
+}
+
+.notify {
+    background-color: #ead8e9;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 10px 5px;
+    border-radius: 8px;
+}
+
+/* ===== STATUS BADGES ===== */
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+.status-true .status-badge {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status-fake .status-badge {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.status-investigation .status-badge {
+    background: #e8dbff;
+    color: #6f42c1;
+}
+
+/* ===== TIMELINE ===== */
+
+.timeline {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.timeline-step {
+    text-align: center;
+}
+
+.timeline-step .circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #d1d1d1;
+    margin: 0 auto;
+}
+
+.timeline-step.active .circle {
+    background: #993594;
+}
+
+.timeline-line {
+    width: 100px;
+    height: 4px;
+    background: #d1d1d1;
+    margin-top: 8px;
+}
+
+.timeline-line.active {
+    background: rgb(104, 75, 142);
+}
+
+.circle.verified-true {
+    background: #28a745 !important;
+}
+
+.circle.verified-fake {
+    background: #dc3545 !important;
+}
+
+.circle.verified-rejected {
+    background: #6c757d !important;
+}
+
+.label {
+    margin-top: 10px;
+    width: 130px;
+    font-size: 15px;
+    color: #333;
+}
+
+.label small {
+    display: block;
+    margin-top: 4px;
+    color: #4c4c4c;
+    font-size: 14px;
+}
+
+.pending-status {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.progress-card a.news-link {
+    color: #041552 !important;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.progress-card a.news-link:hover {
+    color: #2323be !important;
+    text-decoration: none;
+}
+
+
